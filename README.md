@@ -1,7 +1,7 @@
 # 株式会社Next Re.Live 公式サイト
 
 考える → 作る → 届ける → 売る。
-Next Re.Live の公式コーポレート兼サービスLP（PURPOSE 制作事例）。
+Next Re.Live の公式コーポレート兼サービスLP。2026年12月に、動画・SNS運用を中心にした構成へ作り直し（デザインはそのまま。LP制作PURPOSEの掲載は終了）。
 
 - 依存ライブラリなしの静的サイト（HTML / CSS / JavaScript）
 - ビルド不要。リポジトリの中身をそのまま公開すれば動きます
@@ -9,7 +9,7 @@ Next Re.Live の公式コーポレート兼サービスLP（PURPOSE 制作事例
 ```
 index.html            ページ本体
 assets/css/style.css  スタイル（デザイントークンは :root）
-assets/js/main.js     メニュー・工程の追従・PURPOSEの範囲表示・フォーム送信
+assets/js/main.js     メニュー・工程の追従・フォーム送信
 assets/img/           OGP画像 / favicon / アイコン
 favicon.ico, site.webmanifest, robots.txt, sitemap.xml
 ```
@@ -91,4 +91,4 @@ GitHub Pages は MILKUNE STORIES のLPが使う想定なので、このサイト
 
 ## 掲載していない情報（意図的）
 
-代表者名、電話番号、番地、設立年、資本金、従業員数、実績数値、お客様の声は、確認できた情報がないため掲載していません。追加する場合は「会社概要」の `dl` に行を足してください。
+代表者（宮岡 岐興）と設立年（2025年）は掲載済み。電話番号、番地、資本金、従業員数、実績数値、お客様の声は掲載していません。追加する場合は「会社概要」の `dl` に行を足してください。
