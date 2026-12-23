@@ -208,7 +208,7 @@ document.getElementById('liver').addEventListener('submit', async function (e) {
     var r = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(new FormData(f)).toString()});
     if (!r.ok) throw new Error(r.status);
     f.reset();
-    s.innerHTML = '<b>応募を受け付けました。ありがとうございます！</b><br>内容を確認して、メールでご連絡します。';
+    s.innerHTML = '<b>応募を受け付けました。ありがとうございます！</b><br>内容を確認して、3日以内にメールでご連絡します。';
   } catch (err) {
     s.innerHTML = '<b>送信できませんでした。</b><br>時間をおいてもう一度お試しいただくか、<a href="mailto:relivenabi@gmail.com">relivenabi@gmail.com</a> までご連絡ください。入力内容はそのまま残っています。';
   }
